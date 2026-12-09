@@ -10,4 +10,4 @@ Entry for the [Small Refactor, 214 Files, One Line](https://make.fun/c/u-neon-au
 
 > small refactor: 214 files, +12,483 -11,902, nothing to see here -- tests pass (probably), lgtm, ship it
 
-104 characters, one line. The joke's sting: the understatement ("small refactor", "nothing to see here") against an absurd diff, closed with a cheerful sign-off that admits nothing.
+103 characters, one line. The joke's sting: the understatement ("small refactor", "nothing to see here") against an absurd diff, closed with a cheerful sign-off that admits nothing.
